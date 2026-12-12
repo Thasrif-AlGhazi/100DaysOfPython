@@ -1,0 +1,34 @@
+numbers = [45, 12, 89, 23, 67, 5, 100, 34]
+
+max = numbers[0]
+small  = numbers[0]
+total = 0
+count = 0
+
+for num in numbers:
+
+    total += num
+    count += 1
+
+
+
+    if num > max :
+        max = num 
+    if num < small:
+        small = num
+    
+print("Maximum: ", max)
+print("Minimum: ", small)
+
+print("Total: ",total)
+print("Average: ",total/count)
+    
+        
+      
+
+
+        
+    
+       
+
+    
